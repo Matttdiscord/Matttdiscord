@@ -6,7 +6,7 @@ Hola, soy Mateo, mejor conocido como Mat. Soy desarrollador y utilizo la intelig
 
 También he sido Manager, administrador y miembro del staff de diferentes proyectos, llegando a administrar comunidades que suman aproximadamente **200.000 usuarios**.
 
-**Discord:** `mateodeveloper_`
+**Discord:** `mateo_rivera91`
 
 ## ✦ Línea del tiempo
 
